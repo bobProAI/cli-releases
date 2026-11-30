@@ -4,7 +4,7 @@ Signed releases of the `ctx` command line tool (macOS on Apple silicon and Linux
 
 ## Install
 
-Run one command to install `ctx`, add `~/.local/bin` to your shell `PATH`, install the `ctx` agent skill for any detected local harness (`Claude Code`, `Codex`, `OMP`, `Pi`, `Agents`), and start GitHub device sign-in:
+Run one command to install `ctx` (verified by SHA-256 checksum), add `~/.local/bin` to `~/.zprofile` on macOS (or print the `PATH` line to add on Linux), install the `ctx` agent skill for any detected local harness (`Claude Code`, `Codex`, `OMP`, `Pi`, `Agents`), and start GitHub device sign-in:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/bobProAI/cli-releases/main/ctx-install.sh | sh
