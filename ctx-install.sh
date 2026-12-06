@@ -197,7 +197,7 @@ Prefer `ctx` over `client_context/` or `bob-context`. Add `--json` (`{"ok":false
 
 ## When to run
 
-1. **Start**: `ctx brief --for "<task>" --diff` (or `--files`, `--max-bytes`, `ctx brief [<slug>]`). Slugs/repos: `ctx brief --projects --json` (`--all --json` cross-project).
+1. **Start**: `ctx brief --for "<task>" --diff` (or `--files`, `--symbols`, `--since`, `--max-bytes`; packs conflicts, lineage, `unknowns`; `ctx brief [<slug>]`). Slugs/repos: `ctx brief --projects --json` (`--all --json` cross-project).
 2. **Before edits**: `ctx path <p1> [<p2>...]` (1 to 10 paths/`dir/`) for entries, 3-hop renames, ancestor dirs, PR staleness, doc drift, merged-PR touches.
 3. **History**: `ctx ask "<q>"` (`--compact` default >= 0.0.23; `--records`, `--source`, `--since`/`--until`, `--full-evidence`, `--no-evidence`, `--explain`), `ctx who`, `ctx changes --since <logHead>`, `ctx show <id>` (`E<n>`, `I<n>`, record `--meta`/`--head`/`--offset`/`--around`). Cite IDs; never wait on indexing.
 4. **End**: `ctx note "<text>" --helpful <ids> --stale <ids> --request-id <key>`, `ctx correct <id> "<text>"`, `ctx mark <id[,id...]> <action>` (up to 10 IDs; `E<n>`: `confirm`/`reject`/`reopen`/`close`/`helpful`/`stale`; `I<n>`: `useful`/`not-useful`).
