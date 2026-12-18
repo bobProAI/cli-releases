@@ -173,9 +173,9 @@ print_version() {
   say "installed ctx $installed at $target"
 }
 
-# Adds the ctx skill for Claude Code, Codex, OMP, Pi, and Agents, each when
-# its folder exists. Codex keeps its skills in $CODEX_HOME/skills, and
-# CODEX_HOME is $HOME/.codex when it is unset or empty. CTX_NO_SKILL skips
+# Adds the ctx skill for Claude Code, Codex, OMP, Pi, Agents, and Antigravity,
+# each when its folder exists. Codex keeps its skills in $CODEX_HOME/skills,
+# and CODEX_HOME is $HOME/.codex when it is unset or empty. CTX_NO_SKILL skips
 # this step. No outcome stops the install.
 install_skills() {
   if [ -n "${CTX_NO_SKILL:-}" ]; then
@@ -235,6 +235,7 @@ Use `ctx` over `client_context/` or `bob-context`. `--json` (`{"ok":false,"code"
   install_skill OMP "$HOME/.omp/agent"
   install_skill Pi "$HOME/.pi/agent"
   install_skill Agents "$HOME/.agents"
+  install_skill Antigravity "$HOME/.gemini/config"
 }
 
 # Writes the skill to skills/ctx/SKILL.md in the folder $2 of the harness $1,
